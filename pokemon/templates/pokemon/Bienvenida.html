@@ -1,6 +1,7 @@
-def pokemon(request):
-    data_mensaje = {
-        "titulo": "Bienvenido al app de Pokemon Trainer Manager",
-    }
+{% extends "pokemon/base.html" %}
 
-    return render(request, "pokemon/bienvenida.html", data_mensaje)
+{% block title %}Listado de capturas{% endblock %}
+{% block content %}
+  <h1>{{ titulo }}</h1>
+  <p>Bienvenido al catálogo de capturas.</p>
+{% endblock %}
