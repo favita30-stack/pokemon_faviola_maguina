@@ -1,0 +1,6 @@
+def pokemon(request):
+    data_mensaje = {
+        "titulo": "Bienvenido al app de Pokemon Trainer Manager",
+    }
+
+    return render(request, "pokemon/bienvenida.html", data_mensaje)

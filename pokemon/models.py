@@ -2,7 +2,6 @@
 
 from django.db import models
 
-
 # Create your models here.
 
 class Entrenador(models.Model):
@@ -34,11 +33,4 @@ class PokemonCapturado(models.Model):
         # Combina los campos para que sea descriptivo
         return f"{self.especie} - {self.entrenador}"
 
-    # admin.site.register([PokemonCapturado])
-    class EspeciePokemon(models.Model):
-        nombre = models.CharField(max_length=80)
-        numero_pokedex = models.PositiveIntegerField(unique=True)
-
-        def __str__(self):
-            return self.nombre
 
