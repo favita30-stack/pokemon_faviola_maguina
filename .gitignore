@@ -1,0 +1,7 @@
+﻿venv_pokemon_faviola_maguina/
+__pycache__/
+*.py[cod]
+.idea/
+.env
+*.sqlite3
+
